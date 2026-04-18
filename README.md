@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Nikhil 👋
 
-<!--
-**Nikhilkejariwal/nikhilkejariwal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student at Drexel University  
+📊 Interested in Data Analytics, AI, and Business Intelligence  
+💻 Currently building projects in Python and data analysis  
 
-Here are some ideas to get you started:
+## Skills
+- Python, Java  
+- Pandas, NumPy (learning)  
+- Git, GitHub  
+- Data Analysis & Visualization  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Workout Data Tracker (Python) – analyzing workout trends
+- Active on Leetcode to develop and grow my coding skills 
+
+## Goals
+- Build data-driven projects using real-world datasets  
+- Learn SQL and advanced data analytics
+- Learn automation and apply in real world scenarios
