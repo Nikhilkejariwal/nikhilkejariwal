@@ -1,6 +1,6 @@
 # Hi, I'm Nikhil 👋
 
-🎓 Computer Science student at Drexel University  
+🎓 Computer Science (Minor in Data Science and Math) student at Drexel University  
 📊 Interested in Data Analytics, AI, and Business Intelligence  
 💻 Currently building projects in Python and data analysis  
 
